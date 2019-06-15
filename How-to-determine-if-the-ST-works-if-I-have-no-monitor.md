@@ -1,4 +1,4 @@
-How to determine if the ST works if I have no monitor
+
 
 Switch on, the power LED should be on. If not: power supply is dead or badly connected.
 
